@@ -1,0 +1,35 @@
+задание: 4.2.1
+проект: 421-bme
+устройство: 2e8a:000a
+серийный номер: 5303284748B2449C
+порт: /dev/ttyACM0
+начало: 2026-12-14T21:55:06
+   0.000 --> bme_id
+   0.001 <-- bme_id
+   0.001 <-- BME280_NOT_INITIALIZED
+   0.001 --> read_regs 0xD0 1
+   0.002 <-- read_regs 0xD0 1
+   0.002 <-- BME280_NOT_INITIALIZED
+   0.002 --> bme_init 0x76
+   0.002 <-- bme_init 0x76
+   0.011 <-- BME280_OK
+   0.011 --> bme_id
+   0.011 <-- bme_id
+   0.012 <-- BME280_OK
+   0.012 --> read_regs 0xD0 1
+   0.012 <-- read_regs 0xD0 1
+   0.014 <-- BME280_OK 0x60
+   0.014 --> bme_init 0x77
+   0.014 <-- bme_init 0x77
+   0.015 <-- Не удалось прочитать регистр ID
+   0.015 <-- BME280_IO_ERROR
+   0.015 --> read_regs 0xD0 1
+   0.016 <-- read_regs 0xD0 1
+   0.016 <-- BME280_NOT_INITIALIZED
+   0.016 --> bme_init 0x76
+   0.016 <-- bme_init 0x76
+   0.025 <-- BME280_OK
+   0.025 --> read_regs 0xD0 1
+   0.025 <-- read_regs 0xD0 1
+   0.027 <-- BME280_OK 0x60
+   0.027 Проверка 4.2.1 пройдена

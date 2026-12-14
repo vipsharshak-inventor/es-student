@@ -1,0 +1,10 @@
+проект: 501-weather
+устройство: 2e8a:000a
+порт: /dev/ttyACM0
+начало: 2026-12-14T21:58:05
+   0.935 <-- TEMP  19.74 C | PRES  1020.56 hPa | HUM   59.3 %RH
+   1.934 <-- TEMP  19.75 C | PRES  1020.52 hPa | HUM   58.9 %RH
+   2.934 <-- TEMP  19.76 C | PRES  1020.54 hPa | HUM   58.9 %RH
+   3.934 <-- TEMP  19.77 C | PRES  1020.58 hPa | HUM   59.2 %RH
+   4.934 <-- TEMP  19.77 C | PRES  1020.58 hPa | HUM   59.2 %RH
+итог: измерений 5

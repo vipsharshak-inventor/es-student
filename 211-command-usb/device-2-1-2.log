@@ -1,0 +1,32 @@
+задание: 2.1.2
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 5303284748B2449C
+порт: /dev/ttyACM0
+начало: 2026-12-14T21:55:44
+   0.000 --> enable
+   0.123 <-- enable
+   0.123 <-- dbg read_line:122 got enable
+   0.123 <-- inf cmd_enable:30 led on
+   2.126 --> disable
+   2.284 <-- disable
+   2.284 <-- dbg read_line:122 got disable
+   2.284 <-- inf cmd_disable:36 led off
+   4.287 --> info
+   4.384 <-- info
+   4.385 <-- dbg read_line:122 got info
+   4.385 <-- project: 211-command-usb
+   4.385 <-- repo: https://github.com/vipsharshak-inventor/es-student
+   4.385 <-- board: pico
+   4.385 <-- serial: 5303284748B2449C
+   4.385 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   4.386 <-- pico-sdk: 2.3.0
+   6.388 --> ping
+   6.485 <-- ping
+   6.486 <-- dbg read_line:122 got ping
+   6.486 <-- pong
+   8.488 --> nosuchcommand
+   8.767 <-- nosuchcommand
+   8.767 <-- dbg read_line:122 got nosuchcommand
+   8.767 <-- err handle_command:103 unknown command: nosuchcommand
+итог: отправлено команд 5, принято строк 20

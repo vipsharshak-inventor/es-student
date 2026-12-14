@@ -1,0 +1,73 @@
+задание: 2.1.4
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 5303284748B2449C
+порт: /dev/ttyACM0
+начало: 2026-12-14T21:55:53
+   0.000 --> fw_info
+   0.142 <-- fw_info
+   0.142 <-- dbg read_line:122 got fw_info
+   0.142 <-- object          address     value
+   0.143 <-- main            0x10000339  0xb5f0
+   0.143 <-- fw_info         0x10000769  0x4b38
+   0.143 <-- commands        0x10008100
+   0.143 <-- - enable      0x10000281
+   0.143 <-- - disable     0x100002bd
+   0.143 <-- - info        0x100002f9
+   0.143 <-- - version     0x10000301
+   0.143 <-- - ping        0x10000309
+   0.143 <-- - mem_info    0x10000319
+   0.143 <-- - fw_info     0x10000321
+   0.143 <-- - dev_info    0x10000329
+   0.143 <-- - boot_info   0x10000331
+   0.143 <-- DEVICE_PROJECT  0x10007a58  211-command-usb
+   0.144 <-- DEVICE_BOARD    0x10007ab8  pico
+   0.144 <-- data_variable   0x20000fac  101
+   0.144 <-- bss_variable    0x20001ea0  1
+   0.144 <-- stack_variable  0x20041f7c  1946
+   0.144 <-- heap_variable   0x20002398  1951
+   2.147 --> fw_info
+   2.305 <-- fw_info
+   2.305 <-- dbg read_line:122 got fw_info
+   2.305 <-- object          address     value
+   2.305 <-- main            0x10000339  0xb5f0
+   2.305 <-- fw_info         0x10000769  0x4b38
+   2.305 <-- commands        0x10008100
+   2.305 <-- - enable      0x10000281
+   2.305 <-- - disable     0x100002bd
+   2.305 <-- - info        0x100002f9
+   2.306 <-- - version     0x10000301
+   2.306 <-- - ping        0x10000309
+   2.306 <-- - mem_info    0x10000319
+   2.306 <-- - fw_info     0x10000321
+   2.306 <-- - dev_info    0x10000329
+   2.306 <-- - boot_info   0x10000331
+   2.306 <-- DEVICE_PROJECT  0x10007a58  211-command-usb
+   2.306 <-- DEVICE_BOARD    0x10007ab8  pico
+   2.306 <-- data_variable   0x20000fac  102
+   2.306 <-- bss_variable    0x20001ea0  2
+   2.306 <-- stack_variable  0x20041f7c  1946
+   2.307 <-- heap_variable   0x20002398  1951
+   4.309 --> fw_info
+   4.467 <-- fw_info
+   4.467 <-- dbg read_line:122 got fw_info
+   4.467 <-- object          address     value
+   4.467 <-- main            0x10000339  0xb5f0
+   4.467 <-- fw_info         0x10000769  0x4b38
+   4.467 <-- commands        0x10008100
+   4.468 <-- - enable      0x10000281
+   4.468 <-- - disable     0x100002bd
+   4.468 <-- - info        0x100002f9
+   4.468 <-- - version     0x10000301
+   4.468 <-- - ping        0x10000309
+   4.468 <-- - mem_info    0x10000319
+   4.468 <-- - fw_info     0x10000321
+   4.468 <-- - dev_info    0x10000329
+   4.468 <-- - boot_info   0x10000331
+   4.468 <-- DEVICE_PROJECT  0x10007a58  211-command-usb
+   4.469 <-- DEVICE_BOARD    0x10007ab8  pico
+   4.469 <-- data_variable   0x20000fac  103
+   4.469 <-- bss_variable    0x20001ea0  3
+   4.469 <-- stack_variable  0x20041f7c  1946
+   4.469 <-- heap_variable   0x20002398  1951
+итог: отправлено команд 3, принято строк 63

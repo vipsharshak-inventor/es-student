@@ -1,0 +1,63 @@
+задание: 2.2.2
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 5303284748B2449C
+порт: /dev/ttyACM0
+начало: 2026-12-14T21:56:17
+   0.000 --> uptime
+   0.000 <-- uptime
+   0.001 <-- dbg read_line:169 got uptime
+   0.001 <-- uptime: 5002 ms
+   0.402 --> boot_info
+   0.402 <-- boot_info
+   0.402 <-- dbg read_line:169 got boot_info
+   0.402 <-- vector table   0x10000100
+   0.403 <-- stack top    0x20042000
+   0.403 <-- reset        0x100001f7
+   0.403 <-- reset (even) 0x100001f6
+   0.403 <-- gpio in        0xd0000004
+   0.403 <-- led bit      0
+   0.403 <-- gpio_get     0
+   0.804 --> uptime
+   0.804 <-- uptime
+   0.805 <-- dbg read_line:169 got uptime
+   0.805 <-- uptime: 5806 ms
+   1.205 --> boot_info
+   1.206 <-- boot_info
+   1.206 <-- dbg read_line:169 got boot_info
+   1.206 <-- vector table   0x10000100
+   1.206 <-- stack top    0x20042000
+   1.206 <-- reset        0x100001f7
+   1.207 <-- reset (even) 0x100001f6
+   1.207 <-- gpio in        0xd0000004
+   1.207 <-- led bit      0
+   1.207 <-- gpio_get     0
+   1.608 --> uptime
+   1.608 <-- uptime
+   1.608 <-- dbg read_line:169 got uptime
+   1.608 <-- uptime: 6609 ms
+   2.009 --> boot_info
+   2.009 <-- boot_info
+   2.009 <-- dbg read_line:169 got boot_info
+   2.010 <-- vector table   0x10000100
+   2.010 <-- stack top    0x20042000
+   2.010 <-- reset        0x100001f7
+   2.010 <-- reset (even) 0x100001f6
+   2.010 <-- gpio in        0xd0000004
+   2.010 <-- led bit      0
+   2.010 <-- gpio_get     0
+   2.411 --> uptime
+   2.411 <-- uptime
+   2.411 <-- dbg read_line:169 got uptime
+   2.411 <-- uptime: 7412 ms
+   2.812 --> boot_info
+   2.813 <-- boot_info
+   2.813 <-- dbg read_line:169 got boot_info
+   2.813 <-- vector table   0x10000100
+   2.813 <-- stack top    0x20042000
+   2.813 <-- reset        0x100001f7
+   2.813 <-- reset (even) 0x100001f6
+   2.813 <-- gpio in        0xd0000004
+   2.814 <-- led bit      1
+   2.814 <-- gpio_get     1
+итог: отправлено команд 8, принято строк 48
