@@ -1,0 +1,87 @@
+задание: 3.2.6
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 5303284748B2449C
+порт: /dev/ttyACM0
+начало: 2026-12-15T00:30:36
+   0.000 --> 
+   0.502 --> help
+   0.502 <-- help
+   0.502 <-- help             list of commands
+   0.502 <-- mic_bias         measure microphone DC bias
+   0.502 <-- mic_level        measure microphone level: mic_level [<ms>]
+   0.502 <-- wdt_enable       enable watchdog: wdt_enable <timeout_ms>
+   0.503 <-- hang             stop the superloop to test watchdog
+   0.503 <-- reset_reason     show reset reason and watchdog restart count
+   0.503 <-- generate_tone    set PWM tone: generate_tone <Hz>
+   0.503 <-- stream_start     start ADC stream: stream_start [8|16]
+   0.503 <-- stream_stop      stop ADC stream and show counters
+   0.503 <-- dma_cap          capture ADC block through DMA: dma_cap <N>
+   0.503 <-- cap_start        capture ADC samples: cap_start <N> <period_us>
+   0.503 <-- cap_dump         print captured samples and timing
+   0.503 <-- timer_blink_start blink led by timer: timer_blink_start <period_ms>
+   0.504 <-- timer_blink_stop stop timer blink, number of toggles
+   0.504 <-- charge_on        charge RC circuit
+   0.504 <-- charge_off       discharge RC circuit
+   0.504 <-- tm_start         start telemetry: tm_start [<period_ms>]
+   0.504 <-- tm_stop          stop telemetry
+   0.504 <-- get_temp         chip temperature, degrees Celsius
+   0.505 <-- get_voltage      voltage on GP26, ADC input 0
+   0.505 <-- info             device passport
+   0.505 <-- uptime           time since reset
+   0.505 <-- led_enable       turn led on
+   0.505 <-- led_disable      turn led off
+   0.505 <-- led_blink        blink led
+   0.505 <-- led_period       set blink period: led_period <period_ms>
+   0.555 <-- button           button state and press count
+   0.555 <-- pi_start         start pi calculation: pi_start [<terms>]
+   0.555 <-- pi               pi calculation result or state
+   0.555 <-- profiling        profiling results
+   0.555 <-- profiling_reset  reset profiling results
+   1.508 --> info
+   1.558 <-- info
+   1.558 <-- name: es-recorder
+   1.558 <-- version: 1.0.0
+   1.558 <-- project: 321-audio-recorder
+   1.558 <-- repo: https://github.com/vipsharshak-inventor/es-student
+   1.558 <-- board: pico
+   1.558 <-- serial: 5303284748B2449C
+   1.558 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.558 <-- pico-sdk: 2.3.0
+   2.512 --> reset_reason
+   2.562 <-- reset_reason
+   2.562 <-- reset: other, restarts 0
+   3.013 --> wdt_enable 9000
+   3.064 <-- wdt_enable 9000
+   3.064 <-- error: timeout_ms must be 1..8388
+   3.515 --> wdt_enable 2000
+   3.566 <-- wdt_enable 2000
+   3.566 <-- wdt: enabled, timeout 2000 ms
+   4.017 --> uptime
+   4.067 <-- uptime
+   4.067 <-- uptime: 38421 ms
+   7.027 --> uptime
+   7.077 <-- uptime
+   7.077 <-- uptime: 41431 ms
+   7.529 --> hang
+   7.579 <-- hang
+   7.579 <-- hang: superloop stopped
+   8.533 --- ждём перезапуска платы
+  10.585 --- плата снова на связи
+  10.585 --> reset_reason
+  10.635 <-- reset_reason
+  10.635 <-- reset: watchdog, restarts 1
+  11.087 --> uptime
+  11.137 <-- uptime
+  11.137 <-- uptime: 1531 ms
+  11.589 --> info
+  11.639 <-- info
+  11.639 <-- name: es-recorder
+  11.639 <-- version: 1.0.0
+  11.639 <-- project: 321-audio-recorder
+  11.639 <-- repo: https://github.com/vipsharshak-inventor/es-student
+  11.639 <-- board: pico
+  11.639 <-- serial: 5303284748B2449C
+  11.639 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+  11.639 <-- pico-sdk: 2.3.0
+итог: отправлено кадров 12, принято строк 66
